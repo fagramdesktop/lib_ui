@@ -190,6 +190,7 @@ void SideBarButton::paintEvent(QPaintEvent *e) {
 		const auto y = iconTop();
 
 		if (_active) {
+			const auto &icon = computeIcon();
 			const int capsulePaddingH = 10;
 			const int capsulePaddingV = -2;
 			const int capsuleWidth = icon.width() + 2 * capsulePaddingH;
